@@ -1,0 +1,20 @@
+# files the programs create when they run
+defensive.db
+received_files/
+port.info
+me.info
+priv.key
+transfer.json
+__pycache__/
+
+# Visual Studio build files
+.vs/
+x64/
+Debug/
+Release/
+*.exe
+*.pdb
+*.obj
+
+# video is too big for GitHub
+*.mp4
